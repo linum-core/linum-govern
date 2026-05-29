@@ -1,0 +1,18 @@
+{
+  "name": "linum-govern-marketplace",
+  "owner": {
+    "name": "Linum Core",
+    "url": "https://github.com/GgvGomes"
+  },
+  "metadata": {
+    "description": "Marketplace hosting the linum-govern Governed Engineering Operating System plugin.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "linum-govern",
+      "source": "./",
+      "description": "Governed engineering pipeline: plan orchestration, architecture validation, controlled execution, deterministic validation, and ask-gates. Self-contained and portable across repos and machines."
+    }
+  ]
+}

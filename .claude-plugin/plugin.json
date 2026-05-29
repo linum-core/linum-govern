@@ -1,0 +1,19 @@
+{
+  "name": "linum-govern",
+  "version": "0.1.0",
+  "description": "Governed Engineering Operating System for Claude Code: a deterministic CONTEXT -> PLAN -> ARCHITECTURE VALIDATION -> ORCHESTRATION -> EXECUTION -> VALIDATION -> REVIEW -> DELIVERY pipeline driven by slash commands, orchestrator agents, governance skills, and ask-gates. Fully self-contained and portable.",
+  "author": {
+    "name": "Linum Core"
+  },
+  "homepage": "https://github.com/GgvGomes/linum-govern",
+  "repository": "https://github.com/GgvGomes/linum-govern",
+  "license": "MIT",
+  "keywords": [
+    "governance",
+    "orchestration",
+    "engineering-workflow",
+    "planning",
+    "validation",
+    "guardrails"
+  ]
+}

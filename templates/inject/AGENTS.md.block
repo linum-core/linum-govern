@@ -1,0 +1,11 @@
+<!-- BEGIN linum-govern -->
+## linum-govern governance
+
+Agents working in this repo MUST follow the governed pipeline. Source of truth:
+`.claude/linum-govern/docs/` and the plugin flow engine.
+
+- Do not implement before a planned, approved change (`/plan` -> `/govern approve`).
+- Dispatch execution to bundled `lg-*` specialists; subdivide work to subagents.
+- Run deterministic validations from `.claude/linum-govern/config.json` before delivery.
+- Ask-gates surface blocks for dev confirmation; never bypass silently.
+<!-- END linum-govern -->

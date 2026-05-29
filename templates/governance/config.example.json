@@ -1,0 +1,19 @@
+{
+  "packageManager": "bun",
+  "planDir": ".claude/linum-govern/docs/plans",
+  "validationCommands": {
+    "lint": "bun run lint",
+    "typecheck": "tsc --noEmit",
+    "build": "next build",
+    "test": "bun run test:e2e"
+  },
+  "criticalFileGlobs": [
+    "**/auth/**",
+    "**/middleware.*",
+    "**/*.contract.*",
+    "**/api/**",
+    "next.config.*",
+    "**/.github/workflows/**",
+    ".claude/linum-govern/contracts/**"
+  ]
+}

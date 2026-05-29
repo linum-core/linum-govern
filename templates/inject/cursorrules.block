@@ -1,0 +1,6 @@
+# BEGIN linum-govern
+# This repo is governed by linum-govern. Source of truth: .claude/linum-govern/docs/
+# - Plan before implementing; execution follows an approved plan.
+# - Validate with the repo's configured commands before delivery.
+# - Respect critical-file approval; do not bypass governance silently.
+# END linum-govern
